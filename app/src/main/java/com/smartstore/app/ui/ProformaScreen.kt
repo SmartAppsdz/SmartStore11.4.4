@@ -90,6 +90,7 @@ fun ProformaScreen(
         else -> s
     }
 
+    @Composable
     fun statusColor(s: String) = when (s) {
         ProformaStatus.DRAFT -> MaterialTheme.colorScheme.primary
         ProformaStatus.CONVERTED -> EmeraldProfit
